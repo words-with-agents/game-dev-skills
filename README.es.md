@@ -1,6 +1,6 @@
 # Game Dev Skills
 
-Colección de skills para agentes que desarrollan y depuran videojuegos. Cada carpeta contiene las instrucciones, las referencias y las herramientas de una skill independiente.
+Skills reutilizables para desarrollar y depurar videojuegos con agentes de IA. Cada skill incluye sus propias instrucciones, herramientas y referencias. Puedes usarlas con cualquier agente compatible con el formato [Agent Skills](https://agentskills.io/).
 
 [English](README.md) · [Cómo contribuir](CONTRIBUTING.md)
 
@@ -12,17 +12,19 @@ Colección de skills para agentes que desarrollan y depuran videojuegos. Cada ca
 
 ## Instalación
 
-Para instalar una skill en el proyecto actual con Codex, indica su nombre.
+Con Node.js instalado, ejecuta este comando desde la carpeta del juego.
 
 ```sh
-npx skills add words-with-agents/game-dev-skills --skill hand-anatomy -a codex
+npx skills add words-with-agents/game-dev-skills
 ```
 
-Añade `-g` si la quieres utilizar en todos tus proyectos. Para otros agentes, omite `-a codex` y elige el cliente. También puedes copiar una carpeta completa de [skills](skills) al directorio de skills del agente.
+Sigue las indicaciones del instalador para elegir las skills y los agentes. Para instalar solo Hand Anatomy, añade `--skill hand-anatomy`. Añade `-g` para usar las skills en todos tus proyectos.
+
+**Instalación manual.** Copia la carpeta completa de cada skill de [skills](skills) al directorio de skills de tu agente. Si tu agente no reconoce el formato, pídele que lea el archivo `SKILL.md` de la carpeta que corresponda.
 
 ## Ejemplo
 
-> Usa $hand-anatomy para averiguar por qué la mano de apoyo se gira al levantar una caja. Compara la cámara del jugador con una vista lateral. Conserva el esqueleto y comprueba la animación al soltar la caja.
+> Usa la skill hand-anatomy para averiguar por qué la mano de apoyo se gira al levantar una caja. Compara la cámara del jugador con una vista lateral. Conserva el esqueleto y comprueba la animación al soltar la caja.
 
 ![Palma y dorso de las manos izquierda y derecha](skills/hand-anatomy/references/sides.svg)
 

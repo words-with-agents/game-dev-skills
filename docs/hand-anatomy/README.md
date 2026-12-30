@@ -10,17 +10,19 @@ An agent skill for diagnosing reversed hands, impossible finger bends and drifti
 
 ## Install
 
-From your game project, run the following command with Node.js available.
+With Node.js installed, run this command from your game project.
 
 ```sh
-npx skills add words-with-agents/game-dev-skills --skill hand-anatomy -a codex
+npx skills add words-with-agents/game-dev-skills --skill hand-anatomy
 ```
 
-Add `-g` to install for all your Codex projects. For another agent, omit `-a codex` and choose the client interactively. To install manually, copy the **entire** [hand-anatomy folder](../../skills/hand-anatomy) into the client's skills directory. The checker uses only the Python 3.10+ standard library.
+If prompted, choose the agent you use for this project. Add `-g` to install the skill across projects.
 
-Try this in a game project:
+You can also copy the [complete hand-anatomy folder](../../skills/hand-anatomy) into your agent’s skills directory. The checker uses only the Python 3.10+ standard library.
 
-> Use $hand-anatomy to fix the support hand when the player lifts a crate. Reproduce the first bad frame, inspect the final skeleton and skin, and compare the player camera with a side view. Preserve the existing animation when possible. Report before/after measurements and any checks you could not run.
+## Example prompt
+
+> Use the hand-anatomy skill to fix the support hand when the player lifts a crate. Reproduce the first bad frame, inspect the final skeleton and skin, and compare the player camera with a side view. Preserve the existing animation when possible. Report before/after measurements and any checks you could not run.
 
 ## Reproduce a flipped grip
 

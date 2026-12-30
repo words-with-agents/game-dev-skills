@@ -8,19 +8,21 @@ Una skill para que los agentes de programación detecten manos invertidas, artic
 
 ![Vista de la palma y el dorso de las dos manos](../../skills/hand-anatomy/references/sides.svg)
 
-## Instalar en Codex
+## Instalación
 
-Con Node.js disponible, ejecuta en la carpeta del juego:
+Con Node.js instalado, ejecuta este comando desde la carpeta del juego.
 
 ```sh
-npx skills add words-with-agents/game-dev-skills --skill hand-anatomy -a codex
+npx skills add words-with-agents/game-dev-skills --skill hand-anatomy
 ```
 
-Añade `-g` para usarla en todos tus proyectos. Si utilizas otro agente, omite `-a codex` y elige el cliente. También puedes copiar la carpeta [hand-anatomy completa](../../skills/hand-anatomy) al directorio de skills del agente.
+Si el instalador te pide que elijas un agente, selecciona el que uses en el proyecto. Añade `-g` para instalar la skill en todos tus proyectos.
+
+También puedes copiar la [carpeta completa de hand-anatomy](../../skills/hand-anatomy) al directorio de skills de tu agente.
 
 ## Ejemplo para un juego en primera persona
 
-> Usa $hand-anatomy para corregir la mano izquierda al levantar una caja. Busca el primer fotograma que falla, comprueba los ejes locales de los huesos y mide la posición de la palma respecto al agarre. Repite la acción en primera persona y desde una cámara lateral. Compara los resultados y dime qué ha quedado sin comprobar.
+> Usa la skill hand-anatomy para corregir la mano izquierda al levantar una caja. Busca el primer fotograma que falla, comprueba los ejes locales de los huesos y mide la posición de la palma respecto al agarre. Repite la acción en primera persona y desde una cámara lateral. Compara los resultados y dime qué ha quedado sin comprobar.
 
 El agente puede revisar código, poses y capturas. Para hacer las comprobaciones matemáticas necesita datos de tu modelo. El validador funciona con Python 3.10 o posterior sin instalar dependencias.
 

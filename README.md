@@ -1,6 +1,6 @@
 # Game Dev Skills
 
-A collection of reusable agent skills for building and debugging games. Each skill lives in its own folder and includes the instructions and tools it needs. Install only the skills that fit your project.
+Reusable skills for building and debugging games with AI agents. Each skill includes its own instructions, tools and references. Use them with any agent that supports the [Agent Skills](https://agentskills.io/) format.
 
 [Español](README.es.md) · [Contributing](CONTRIBUTING.md)
 
@@ -12,17 +12,19 @@ A collection of reusable agent skills for building and debugging games. Each ski
 
 ## Install
 
-Choose a skill by name. This example installs Hand Anatomy in the current project for Codex.
+With Node.js installed, run this command from your game project.
 
 ```sh
-npx skills add words-with-agents/game-dev-skills --skill hand-anatomy -a codex
+npx skills add words-with-agents/game-dev-skills
 ```
 
-Add `-g` to make it available across projects. For other agents, omit `-a codex` to choose a client. For a manual installation, copy a complete folder from [skills](skills) into the client's skills directory. Keep references, scripts and assets together.
+Follow the installer prompts to choose skills and agents. To install only Hand Anatomy, append `--skill hand-anatomy`. Add `-g` to make the selected skills available across projects.
+
+**Manual installation.** Copy each complete skill folder from [skills](skills) into your agent’s skills directory. If your agent lacks native skill support, ask it to read the relevant `SKILL.md` file from a local checkout.
 
 ## Example
 
-> Use $hand-anatomy to find out why the support hand turns backward when the player picks up a box. Compare the final game camera with a side view. Preserve the existing rig and verify the fix during release.
+> Use the hand-anatomy skill to find out why the support hand turns backward when the player picks up a box. Compare the final game camera with a side view. Preserve the existing rig and verify the fix during release.
 
 ![Hand Anatomy reference showing both hands, palms and backs](skills/hand-anatomy/references/sides.svg)
 
