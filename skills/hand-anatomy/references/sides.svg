@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="794" viewBox="0 0 1440 794" role="img">
+<title>Which hand is it?</title><desc>Use the character’s side. Face the hand straight on with the fingertips up and the image unmirrored.</desc>
+<rect width="1440" height="794" fill="#f6f5f0"/>
+<g font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="44" y="48" text-anchor="start" fill="#006f64" font-size="17" font-weight="700">HAND ANATOMY     /     FIELD GUIDE     01</text>
+<text x="44" y="111" text-anchor="start" fill="#142f3a" font-size="49" font-weight="700">Which hand is it?</text>
+<text x="44" y="153" text-anchor="start" fill="#455e6a" font-size="22" font-weight="400">Use the character’s side. Face the hand straight on with the fingertips up and the image unmirrored.</text>
+<rect x="42" y="187" width="329" height="501" rx="18" fill="#ffffff"/>
+<text x="62" y="227" text-anchor="start" fill="#142f3a" font-size="27" font-weight="700">Left</text>
+<text x="350" y="225" text-anchor="end" fill="#006f64" font-size="16" font-weight="700">PALM</text>
+<g transform="translate(359 247) scale(-0.93 0.93)">
+<path d="M98 412 L98 360 C94 336 71 313 68 280 L63 223 L49 107 C47 91 49 81 62 80 C76 79 80 91 82 105 L96 182 Q100 193 100 177 L92 50 C90 33 97 24 110 24 C121 24 128 32 128 48 L137 166 Q141 176 142 164 L144 27 C144 12 151 4 163 4 C176 4 183 15 182 30 L178 166 Q181 178 184 163 L192 60 C193 46 200 36 212 37 C224 38 231 48 229 66 L219 185 C215 213 225 230 220 252 Q221 260 231 247 L252 219 C265 200 279 190 290 202 C302 214 294 228 284 241 L259 277 C244 312 222 340 193 357 L193 412" fill="#f5d6b3" stroke="#142f3a" stroke-width="2.6" />
+<path d="M90 237 Q147 198 201 231 M86 255 Q129 228 178 256 M208 251 Q161 263 170 329 M104 354 Q144 363 183 354 M102 364 Q133 372 176 367 M68 164 l14 -2 M60 130 l17 -3 M104 128 l21 -1 M102 78 h19 M150 114 h23 M152 61 h21 M194 134 l22 2 M201 90 l16 2 M249 236 l13 12 M221 270 l15 13" fill="none" stroke="#ac7149" stroke-width="1.8" />
+<path d="M183 330 Q171 281 219 265 Q260 228 275 212" fill="none" stroke="#d18c54" stroke-width="1.4" />
+<circle cx="269" cy="256" r="5" fill="#be461b"/><path d="M269 256 L284 273" fill="none" stroke="#be461b" stroke-width="2.2" />
+</g>
+<text x="206" y="665" text-anchor="middle" fill="#be461b" font-size="18" font-weight="700">Thumb on your left</text>
+<rect x="383" y="187" width="329" height="501" rx="18" fill="#ffffff"/>
+<text x="403" y="227" text-anchor="start" fill="#142f3a" font-size="27" font-weight="700">Right</text>
+<text x="691" y="225" text-anchor="end" fill="#006f64" font-size="16" font-weight="700">PALM</text>
+<g transform="translate(394 247) scale(0.93 0.93)">
+<path d="M98 412 L98 360 C94 336 71 313 68 280 L63 223 L49 107 C47 91 49 81 62 80 C76 79 80 91 82 105 L96 182 Q100 193 100 177 L92 50 C90 33 97 24 110 24 C121 24 128 32 128 48 L137 166 Q141 176 142 164 L144 27 C144 12 151 4 163 4 C176 4 183 15 182 30 L178 166 Q181 178 184 163 L192 60 C193 46 200 36 212 37 C224 38 231 48 229 66 L219 185 C215 213 225 230 220 252 Q221 260 231 247 L252 219 C265 200 279 190 290 202 C302 214 294 228 284 241 L259 277 C244 312 222 340 193 357 L193 412" fill="#f5d6b3" stroke="#142f3a" stroke-width="2.6" />
+<path d="M90 237 Q147 198 201 231 M86 255 Q129 228 178 256 M208 251 Q161 263 170 329 M104 354 Q144 363 183 354 M102 364 Q133 372 176 367 M68 164 l14 -2 M60 130 l17 -3 M104 128 l21 -1 M102 78 h19 M150 114 h23 M152 61 h21 M194 134 l22 2 M201 90 l16 2 M249 236 l13 12 M221 270 l15 13" fill="none" stroke="#ac7149" stroke-width="1.8" />
+<path d="M183 330 Q171 281 219 265 Q260 228 275 212" fill="none" stroke="#d18c54" stroke-width="1.4" />
+<circle cx="269" cy="256" r="5" fill="#be461b"/><path d="M269 256 L284 273" fill="none" stroke="#be461b" stroke-width="2.2" />
+</g>
+<text x="547" y="665" text-anchor="middle" fill="#be461b" font-size="18" font-weight="700">Thumb on your right</text>
+<rect x="724" y="187" width="329" height="501" rx="18" fill="#ffffff"/>
+<text x="744" y="227" text-anchor="start" fill="#142f3a" font-size="27" font-weight="700">Left</text>
+<text x="1032" y="225" text-anchor="end" fill="#006f64" font-size="16" font-weight="700">BACK</text>
+<g transform="translate(735 247) scale(0.93 0.93)">
+<path d="M98 412 L98 360 C94 336 71 313 68 280 L63 223 L49 107 C47 91 49 81 62 80 C76 79 80 91 82 105 L96 182 Q100 193 100 177 L92 50 C90 33 97 24 110 24 C121 24 128 32 128 48 L137 166 Q141 176 142 164 L144 27 C144 12 151 4 163 4 C176 4 183 15 182 30 L178 166 Q181 178 184 163 L192 60 C193 46 200 36 212 37 C224 38 231 48 229 66 L219 185 C215 213 225 230 220 252 Q221 260 231 247 L252 219 C265 200 279 190 290 202 C302 214 294 228 284 241 L259 277 C244 312 222 340 193 357 L193 412" fill="#d4e4e6" stroke="#142f3a" stroke-width="2.6" />
+<path d="M87 238 Q114 273 120 334 M120 219 L135 333 M158 214 L151 332 M197 225 Q177 282 165 335 M78 156 l-13 3 M104 127 h20 M151 115 h20 M194 135 h21 M109 355 Q144 362 182 354" fill="none" stroke="#648997" stroke-width="1.7" />
+<g transform="translate(64 101) rotate(-9)">
+<path d="M-10 10 Q0 15 10 10 L10 -6 Q9 -13 0 -13 Q-10 -13 -10 -5 Z" fill="#fbfbf6" stroke="#648997" stroke-width="1.7" />
+</g>
+<g transform="translate(110 45) rotate(-4)">
+<path d="M-10 10 Q0 15 10 10 L10 -6 Q9 -13 0 -13 Q-10 -13 -10 -5 Z" fill="#fbfbf6" stroke="#648997" stroke-width="1.7" />
+</g>
+<g transform="translate(163 25) rotate(0)">
+<path d="M-10 10 Q0 15 10 10 L10 -6 Q9 -13 0 -13 Q-10 -13 -10 -5 Z" fill="#fbfbf6" stroke="#648997" stroke-width="1.7" />
+</g>
+<g transform="translate(210 58) rotate(4)">
+<path d="M-10 10 Q0 15 10 10 L10 -6 Q9 -13 0 -13 Q-10 -13 -10 -5 Z" fill="#fbfbf6" stroke="#648997" stroke-width="1.7" />
+</g>
+<g transform="translate(276 218) rotate(40)">
+<path d="M-10 10 Q0 15 10 10 L10 -6 Q9 -13 0 -13 Q-10 -13 -10 -5 Z" fill="#fbfbf6" stroke="#648997" stroke-width="1.7" />
+</g>
+<circle cx="269" cy="256" r="5" fill="#be461b"/><path d="M269 256 L284 273" fill="none" stroke="#be461b" stroke-width="2.2" />
+</g>
+<text x="888" y="665" text-anchor="middle" fill="#be461b" font-size="18" font-weight="700">Thumb on your right</text>
+<rect x="1065" y="187" width="329" height="501" rx="18" fill="#ffffff"/>
+<text x="1085" y="227" text-anchor="start" fill="#142f3a" font-size="27" font-weight="700">Right</text>
+<text x="1373" y="225" text-anchor="end" fill="#006f64" font-size="16" font-weight="700">BACK</text>
+<g transform="translate(1382 247) scale(-0.93 0.93)">
+<path d="M98 412 L98 360 C94 336 71 313 68 280 L63 223 L49 107 C47 91 49 81 62 80 C76 79 80 91 82 105 L96 182 Q100 193 100 177 L92 50 C90 33 97 24 110 24 C121 24 128 32 128 48 L137 166 Q141 176 142 164 L144 27 C144 12 151 4 163 4 C176 4 183 15 182 30 L178 166 Q181 178 184 163 L192 60 C193 46 200 36 212 37 C224 38 231 48 229 66 L219 185 C215 213 225 230 220 252 Q221 260 231 247 L252 219 C265 200 279 190 290 202 C302 214 294 228 284 241 L259 277 C244 312 222 340 193 357 L193 412" fill="#d4e4e6" stroke="#142f3a" stroke-width="2.6" />
+<path d="M87 238 Q114 273 120 334 M120 219 L135 333 M158 214 L151 332 M197 225 Q177 282 165 335 M78 156 l-13 3 M104 127 h20 M151 115 h20 M194 135 h21 M109 355 Q144 362 182 354" fill="none" stroke="#648997" stroke-width="1.7" />
+<g transform="translate(64 101) rotate(-9)">
+<path d="M-10 10 Q0 15 10 10 L10 -6 Q9 -13 0 -13 Q-10 -13 -10 -5 Z" fill="#fbfbf6" stroke="#648997" stroke-width="1.7" />
+</g>
+<g transform="translate(110 45) rotate(-4)">
+<path d="M-10 10 Q0 15 10 10 L10 -6 Q9 -13 0 -13 Q-10 -13 -10 -5 Z" fill="#fbfbf6" stroke="#648997" stroke-width="1.7" />
+</g>
+<g transform="translate(163 25) rotate(0)">
+<path d="M-10 10 Q0 15 10 10 L10 -6 Q9 -13 0 -13 Q-10 -13 -10 -5 Z" fill="#fbfbf6" stroke="#648997" stroke-width="1.7" />
+</g>
+<g transform="translate(210 58) rotate(4)">
+<path d="M-10 10 Q0 15 10 10 L10 -6 Q9 -13 0 -13 Q-10 -13 -10 -5 Z" fill="#fbfbf6" stroke="#648997" stroke-width="1.7" />
+</g>
+<g transform="translate(276 218) rotate(40)">
+<path d="M-10 10 Q0 15 10 10 L10 -6 Q9 -13 0 -13 Q-10 -13 -10 -5 Z" fill="#fbfbf6" stroke="#648997" stroke-width="1.7" />
+</g>
+<circle cx="269" cy="256" r="5" fill="#be461b"/><path d="M269 256 L284 273" fill="none" stroke="#be461b" stroke-width="2.2" />
+</g>
+<text x="1229" y="665" text-anchor="middle" fill="#be461b" font-size="18" font-weight="700">Thumb on your left</text>
+<text x="46" y="744" text-anchor="start" fill="#455e6a" font-size="21" font-weight="400">Check the palm creases or nails before assigning a side. For a rotated or closed hand, use the 3D test.</text>
+</g></svg>

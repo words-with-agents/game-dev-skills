@@ -1,0 +1,17 @@
+{
+  "armature": "Rig",
+  "hand": "Hand.R",
+  "side": "right",
+  "rest_frame": 0,
+  "frames": [1, 2],
+  "landmarks": [
+    "Hand.R",
+    "Thumb.01.R", "Thumb.02.R", "Thumb.03.R", {"tail": "Thumb.03.R"},
+    "Index.01.R", "Index.02.R", "Index.03.R", {"tail": "Index.03.R"},
+    "Middle.01.R", "Middle.02.R", "Middle.03.R", {"tail": "Middle.03.R"},
+    "Ring.01.R", "Ring.02.R", "Ring.03.R", {"tail": "Ring.03.R"},
+    "Little.01.R", "Little.02.R", "Little.03.R", {"tail": "Little.03.R"}
+  ],
+  "palm": [{"object": "Back.R"}, {"object": "Palm.R"}],
+  "elbow": "Forearm.R"
+}

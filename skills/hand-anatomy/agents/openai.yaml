@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hand Anatomy"
+  short_description: "Check hand orientation, finger motion and game grips"
+  default_prompt: "Use $hand-anatomy to inspect both hands, fix the pose and verify the result in motion."

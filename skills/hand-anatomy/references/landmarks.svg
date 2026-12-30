@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="922" viewBox="0 0 1440 922" role="img">
+<title>Map the 21 landmarks</title><desc>Right hand, palm toward you. Record joint centers in a single 3D space after animation and inverse kinematics.</desc>
+<rect width="1440" height="922" fill="#f6f5f0"/>
+<g font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="44" y="48" text-anchor="start" fill="#006f64" font-size="17" font-weight="700">HAND ANATOMY     /     FIELD GUIDE     02</text>
+<text x="44" y="111" text-anchor="start" fill="#142f3a" font-size="49" font-weight="700">Map the 21 landmarks</text>
+<text x="44" y="153" text-anchor="start" fill="#455e6a" font-size="22" font-weight="400">Right hand, palm toward you. Record joint centers in a single 3D space after animation and inverse kinematics.</text>
+<rect x="43" y="190" width="568" height="679" rx="18" fill="#ffffff"/>
+<rect x="628" y="190" width="768" height="679" rx="18" fill="#ffffff"/>
+<g transform="translate(68 216) scale(1.47)">
+<path d="M98 412 L98 360 C94 336 71 313 68 280 L63 223 L49 107 C47 91 49 81 62 80 C76 79 80 91 82 105 L96 182 Q100 193 100 177 L92 50 C90 33 97 24 110 24 C121 24 128 32 128 48 L137 166 Q141 176 142 164 L144 27 C144 12 151 4 163 4 C176 4 183 15 182 30 L178 166 Q181 178 184 163 L192 60 C193 46 200 36 212 37 C224 38 231 48 229 66 L219 185 C215 213 225 230 220 252 Q221 260 231 247 L252 219 C265 200 279 190 290 202 C302 214 294 228 284 241 L259 277 C244 312 222 340 193 357 L193 412" fill="#f5d6b3" stroke="#142f3a" stroke-width="2.6" />
+<path d="M140 365 L199 209 L81 224 Z" fill="#e0eee2" stroke="#006f64" stroke-width="1" />
+<path d="M140 365 L186 319" fill="none" stroke="#c54b1b" stroke-width="3" />
+<path d="M186 319 L226 280" fill="none" stroke="#c54b1b" stroke-width="3" />
+<path d="M226 280 L256 243" fill="none" stroke="#c54b1b" stroke-width="3" />
+<path d="M256 243 L279 215" fill="none" stroke="#c54b1b" stroke-width="3" />
+<path d="M140 365 L199 209" fill="none" stroke="#007466" stroke-width="3" />
+<path d="M199 209 L205 135" fill="none" stroke="#007466" stroke-width="3" />
+<path d="M205 135 L208 90" fill="none" stroke="#007466" stroke-width="3" />
+<path d="M208 90 L210 55" fill="none" stroke="#007466" stroke-width="3" />
+<path d="M140 365 L159 198" fill="none" stroke="#255eac" stroke-width="3" />
+<path d="M159 198 L161 114" fill="none" stroke="#255eac" stroke-width="3" />
+<path d="M161 114 L163 61" fill="none" stroke="#255eac" stroke-width="3" />
+<path d="M163 61 L163 23" fill="none" stroke="#255eac" stroke-width="3" />
+<path d="M140 365 L117 205" fill="none" stroke="#8643a0" stroke-width="3" />
+<path d="M117 205 L115 128" fill="none" stroke="#8643a0" stroke-width="3" />
+<path d="M115 128 L112 78" fill="none" stroke="#8643a0" stroke-width="3" />
+<path d="M112 78 L110 42" fill="none" stroke="#8643a0" stroke-width="3" />
+<path d="M140 365 L81 224" fill="none" stroke="#605c55" stroke-width="3" />
+<path d="M81 224 L74 164" fill="none" stroke="#605c55" stroke-width="3" />
+<path d="M74 164 L68 128" fill="none" stroke="#605c55" stroke-width="3" />
+<path d="M68 128 L64 97" fill="none" stroke="#605c55" stroke-width="3" />
+<circle cx="140" cy="365" r="10.8" fill="white"/><circle cx="140" cy="365" r="9.6" fill="#142f3a"/><text x="140" y="368.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">0</text>
+<circle cx="186" cy="319" r="10.8" fill="white"/><circle cx="186" cy="319" r="9.6" fill="#c54b1b"/><text x="186" y="322.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">1</text>
+<circle cx="226" cy="280" r="10.8" fill="white"/><circle cx="226" cy="280" r="9.6" fill="#c54b1b"/><text x="226" y="283.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">2</text>
+<circle cx="256" cy="243" r="10.8" fill="white"/><circle cx="256" cy="243" r="9.6" fill="#c54b1b"/><text x="256" y="246.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">3</text>
+<circle cx="279" cy="215" r="10.8" fill="white"/><circle cx="279" cy="215" r="9.6" fill="#c54b1b"/><text x="279" y="218.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">4</text>
+<circle cx="199" cy="209" r="10.8" fill="white"/><circle cx="199" cy="209" r="9.6" fill="#007466"/><text x="199" y="212.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">5</text>
+<circle cx="205" cy="135" r="10.8" fill="white"/><circle cx="205" cy="135" r="9.6" fill="#007466"/><text x="205" y="138.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">6</text>
+<circle cx="208" cy="90" r="10.8" fill="white"/><circle cx="208" cy="90" r="9.6" fill="#007466"/><text x="208" y="93.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">7</text>
+<circle cx="210" cy="55" r="10.8" fill="white"/><circle cx="210" cy="55" r="9.6" fill="#007466"/><text x="210" y="58.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">8</text>
+<circle cx="159" cy="198" r="10.8" fill="white"/><circle cx="159" cy="198" r="9.6" fill="#255eac"/><text x="159" y="201.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">9</text>
+<circle cx="161" cy="114" r="10.8" fill="white"/><circle cx="161" cy="114" r="9.6" fill="#255eac"/><text x="161" y="117.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">10</text>
+<circle cx="163" cy="61" r="10.8" fill="white"/><circle cx="163" cy="61" r="9.6" fill="#255eac"/><text x="163" y="64.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">11</text>
+<circle cx="163" cy="23" r="10.8" fill="white"/><circle cx="163" cy="23" r="9.6" fill="#255eac"/><text x="163" y="26.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">12</text>
+<circle cx="117" cy="205" r="10.8" fill="white"/><circle cx="117" cy="205" r="9.6" fill="#8643a0"/><text x="117" y="208.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">13</text>
+<circle cx="115" cy="128" r="10.8" fill="white"/><circle cx="115" cy="128" r="9.6" fill="#8643a0"/><text x="115" y="131.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">14</text>
+<circle cx="112" cy="78" r="10.8" fill="white"/><circle cx="112" cy="78" r="9.6" fill="#8643a0"/><text x="112" y="81.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">15</text>
+<circle cx="110" cy="42" r="10.8" fill="white"/><circle cx="110" cy="42" r="9.6" fill="#8643a0"/><text x="110" y="45.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">16</text>
+<circle cx="81" cy="224" r="10.8" fill="white"/><circle cx="81" cy="224" r="9.6" fill="#605c55"/><text x="81" y="227.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">17</text>
+<circle cx="74" cy="164" r="10.8" fill="white"/><circle cx="74" cy="164" r="9.6" fill="#605c55"/><text x="74" y="167.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">18</text>
+<circle cx="68" cy="128" r="10.8" fill="white"/><circle cx="68" cy="128" r="9.6" fill="#605c55"/><text x="68" y="131.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">19</text>
+<circle cx="64" cy="97" r="10.8" fill="white"/><circle cx="64" cy="97" r="9.6" fill="#605c55"/><text x="64" y="100.4" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="700">20</text>
+<path d="M32 331 v-46 l-5 8 m5 -8 l5 8 M32 331 h38 l-8 -5 m8 5 l-8 5" fill="none" stroke="#142f3a" stroke-width="2" />
+<text x="32" y="278" text-anchor="middle" fill="#142f3a" font-size="10" font-weight="700">+Y</text>
+<text x="67" y="347" text-anchor="start" fill="#142f3a" font-size="10" font-weight="700">+X</text>
+<circle cx="32" cy="331" r="5" fill="#142f3a"/><circle cx="32" cy="331" r="3.8" fill="white"/><circle cx="32" cy="331" r="1.9" fill="#142f3a"/><text x="32" y="349" text-anchor="middle" fill="#142f3a" font-size="10" font-weight="700">+Z out</text>
+</g>
+<text x="669" y="242" text-anchor="start" fill="#142f3a" font-size="26" font-weight="700">0   /   Wrist</text>
+<text x="669" y="280" text-anchor="start" fill="#455e6a" font-size="19" font-weight="400">Follow each digit from its base to the fingertip.</text>
+<circle cx="680" cy="328" r="7" fill="#c54b1b"/><text x="703" y="335" text-anchor="start" fill="#c54b1b" font-size="21" font-weight="700">Thumb</text>
+<text x="835" y="335" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">1</text>
+<text x="868" y="335" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">CMC</text>
+<text x="961" y="335" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">2</text>
+<text x="994" y="335" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">MCP</text>
+<text x="1087" y="335" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">3</text>
+<text x="1120" y="335" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">IP</text>
+<text x="1213" y="335" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">4</text>
+<text x="1246" y="335" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">TIP</text>
+<circle cx="680" cy="382" r="7" fill="#007466"/><text x="703" y="389" text-anchor="start" fill="#007466" font-size="21" font-weight="700">Index</text>
+<text x="835" y="389" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">5</text>
+<text x="868" y="389" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">MCP</text>
+<text x="961" y="389" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">6</text>
+<text x="994" y="389" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">PIP</text>
+<text x="1087" y="389" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">7</text>
+<text x="1120" y="389" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">DIP</text>
+<text x="1213" y="389" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">8</text>
+<text x="1246" y="389" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">TIP</text>
+<circle cx="680" cy="436" r="7" fill="#255eac"/><text x="703" y="443" text-anchor="start" fill="#255eac" font-size="21" font-weight="700">Middle</text>
+<text x="835" y="443" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">9</text>
+<text x="868" y="443" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">MCP</text>
+<text x="961" y="443" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">10</text>
+<text x="994" y="443" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">PIP</text>
+<text x="1087" y="443" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">11</text>
+<text x="1120" y="443" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">DIP</text>
+<text x="1213" y="443" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">12</text>
+<text x="1246" y="443" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">TIP</text>
+<circle cx="680" cy="490" r="7" fill="#8643a0"/><text x="703" y="497" text-anchor="start" fill="#8643a0" font-size="21" font-weight="700">Ring</text>
+<text x="835" y="497" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">13</text>
+<text x="868" y="497" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">MCP</text>
+<text x="961" y="497" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">14</text>
+<text x="994" y="497" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">PIP</text>
+<text x="1087" y="497" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">15</text>
+<text x="1120" y="497" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">DIP</text>
+<text x="1213" y="497" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">16</text>
+<text x="1246" y="497" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">TIP</text>
+<circle cx="680" cy="544" r="7" fill="#605c55"/><text x="703" y="551" text-anchor="start" fill="#605c55" font-size="21" font-weight="700">Little</text>
+<text x="835" y="551" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">17</text>
+<text x="868" y="551" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">MCP</text>
+<text x="961" y="551" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">18</text>
+<text x="994" y="551" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">PIP</text>
+<text x="1087" y="551" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">19</text>
+<text x="1120" y="551" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">DIP</text>
+<text x="1213" y="551" text-anchor="start" fill="#142f3a" font-size="19" font-weight="700">20</text>
+<text x="1246" y="551" text-anchor="start" fill="#455e6a" font-size="17" font-weight="400">TIP</text>
+<path d="M668 577 H1354" fill="none" stroke="#cad2cf" stroke-width="2" />
+<text x="668" y="625" text-anchor="start" fill="#142f3a" font-size="25" font-weight="700">The palm triangle</text>
+<text x="668" y="668" text-anchor="start" fill="#006f64" font-size="23" font-weight="700">N = normalize((P5 − P0) × (P17 − P0))</text>
+<text x="668" y="711" text-anchor="start" fill="#455e6a" font-size="20" font-weight="400">In right-handed coordinates, N points through the palm</text>
+<text x="668" y="742" text-anchor="start" fill="#455e6a" font-size="20" font-weight="400">of a right hand and through the back of a left hand.</text>
+<text x="668" y="796" text-anchor="start" fill="#142f3a" font-size="20" font-weight="700">Test against an independent palm marker. A normal</text>
+<text x="668" y="826" text-anchor="start" fill="#142f3a" font-size="20" font-weight="700">built from the same three points cannot verify side.</text>
+</g></svg>
